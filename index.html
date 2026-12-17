@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Drive Showcase</title>
+  <title>App Download</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -43,7 +43,6 @@
       overflow: hidden;
     }
 
-    /* Full-bleed clear background */
     .bg-mirror {
       position: fixed;
       inset: 0;
@@ -56,7 +55,6 @@
       z-index: 0;
     }
 
-    /* Light gradient only near the bottom so the image stays clear */
     .bg-overlay {
       position: fixed;
       inset: 0;
@@ -70,7 +68,6 @@
       z-index: 1;
     }
 
-    /* Clear frosted mirror card */
     .card {
       position: relative;
       z-index: 2;
@@ -96,7 +93,6 @@
       animation: fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
-    /* Diagonal mirror sheen */
     .card::before {
       content: "";
       position: absolute;
@@ -155,7 +151,6 @@
       margin-bottom: 1.25rem;
     }
 
-    /* Primary CTA with sheen hover */
     .cta-link {
       position: relative;
       overflow: hidden;
@@ -255,18 +250,18 @@
   <main class="card">
     <span class="eyebrow">
       <span class="eyebrow-dot" aria-hidden="true"></span>
-      Shared Collection
+      Android Package
     </span>
 
-    <h1>Drive Files</h1>
-    <p class="hint">Tap below to download the shared file directly.</p>
+    <h1>Kuku TV</h1>
+    <p class="hint">Tap below to download the APK file directly (36.8 MB).</p>
 
     <a
       class="cta-link"
-      href="https://drive.google.com/uc?export=download&id=10RguXuOgX74-JNPN-srVF_1-aI563Ddx"
-      rel="noopener noreferrer"
+      href="https://github.com/DinthilangDaimari/Din-app/releases/download/Din-v1.0.0/Kuku_TV_v5.8.7.5080703.apk"
+      download
     >
-      <span>Download File</span>
+      <span>Download APK</span>
       <span class="cta-arrow" aria-hidden="true">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
           <path d="M12 3v12" />
@@ -276,7 +271,7 @@
       </span>
     </a>
 
-    <p class="meta">Hosted on Google Drive</p>
+    <p class="meta">Direct APK Download</p>
   </main>
 </body>
 </html>
