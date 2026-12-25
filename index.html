@@ -21,7 +21,7 @@
   <meta property="og:image:alt" content="Dinthilang Daimari cyber app icon" />
 
   <!-- Twitter / X fallback -->
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Kuku TV — App Download" />
   <meta name="twitter:description" content="Follow on Instagram to unlock New 1.0.1 (Old 1.0.0 is 36.8 MB)." />
   <meta name="twitter:image" content="https://dinthilangdaimari.github.io/Din.io/app-icon.png" />
@@ -131,6 +131,16 @@
         transparent 60%
       );
       pointer-events: none;
+    }
+
+    .app-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      object-fit: cover;
+      margin-bottom: 0.55rem;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
     }
 
     .eyebrow {
@@ -307,6 +317,14 @@
   <div class="bg-overlay" aria-hidden="true"></div>
 
   <main class="card">
+    <img
+      class="app-icon"
+      src="./app-icon.png"
+      alt="Kuku TV app icon"
+      width="64"
+      height="64"
+    />
+
     <span class="eyebrow">
       <span class="eyebrow-dot" aria-hidden="true"></span>
       Android Package
