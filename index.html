@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kuku TV — App Download</title>
-  <meta name="description" content="Download Kuku TV for Android (New 1.0.1 or Old 1.0.0)." />
+  <meta name="description" content="Download Kuku TV for Android (New 1.0.1) or join the WhatsApp Channel." />
   <meta name="theme-color" content="#0b0e14" />
 
   <!-- Link preview / Open Graph tags (WhatsApp, Telegram, Discord, etc.) -->
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://dinthilangdaimari.github.io/Din.io/" />
   <meta property="og:title" content="Kuku TV — App Download" />
-  <meta property="og:description" content="Follow on Instagram to unlock New 1.0.1 (Old 1.0.0 is 36.8 MB)." />
+  <meta property="og:description" content="Follow on Instagram to unlock New 1.0.1 or join the WhatsApp Channel." />
   <meta property="og:image" content="https://dinthilangdaimari.github.io/Din.io/app-icon.png?v=2" />
   <meta property="og:image:secure_url" content="https://dinthilangdaimari.github.io/Din.io/app-icon.png?v=2" />
   <meta property="og:image:type" content="image/png" />
@@ -23,7 +23,7 @@
   <!-- Twitter / X fallback -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Kuku TV — App Download" />
-  <meta name="twitter:description" content="Follow on Instagram to unlock New 1.0.1 (Old 1.0.0 is 36.8 MB)." />
+  <meta name="twitter:description" content="Follow on Instagram to unlock New 1.0.1 or join the WhatsApp Channel." />
   <meta name="twitter:image" content="https://dinthilangdaimari.github.io/Din.io/app-icon.png?v=2" />
 
   <!-- Browser / PWA icons -->
@@ -291,6 +291,10 @@
       transform: translateY(2px);
     }
 
+    .cta-link:hover .cta-external {
+      transform: translate(1px, -1px);
+    }
+
     .meta {
       margin-top: 0.65rem;
       font-size: 0.66rem;
@@ -331,7 +335,7 @@
     </span>
 
     <h1>Kuku TV</h1>
-    <p class="hint" id="hint-text">Follow on Instagram to unlock New 1.0.1 (Old 1.0.0 is 36.8 MB).</p>
+    <p class="hint" id="hint-text">Follow on Instagram to unlock New 1.0.1, or join our WhatsApp Channel.</p>
 
     <div class="btn-group">
       <a
@@ -368,40 +372,41 @@
       </a>
 
       <a
-        id="old-dl-btn"
+        id="whatsapp-channel-btn"
         class="cta-link cta-link--secondary"
         href="https://whatsapp.com/channel/0029VbAEnI4DZ4LddxZbvK1d"
-        download="whatsapp link"
+        target="_blank"
+        rel="noopener noreferrer"
       >
-        <span>WHATSAPP CHANNEL</span>
-        <span class="cta-icon cta-arrow" aria-hidden="true">
+        <span>Join WhatsApp Channel</span>
+        <span class="cta-icon cta-external" aria-hidden="true">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 3v12" />
-            <path d="m7 10 5 5 5-5" />
-            <path d="M5 20h14" />
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
           </svg>
         </span>
       </a>
     </div>
 
-    <p class="meta">New 1.0.1 • Old 1.0.0 (36.8 MB)</p>
+    <p class="meta">New 1.0.1 APK • WhatsApp Channel</p>
   </main>
 
   <script>
-    const RELEASES = {
+    const LINKS = {
       newApk: "https://github.com/DinthilangDaimari/Din-app/releases/download/Din-v1.0.1/Kuku_TV_v5.8.7.5080703._src_sign.apk",
-      oldApk: "https://whatsapp.com/channel/0029VbAEnI4DZ4LddxZbvK1d"
+      whatsappChannel: "https://whatsapp.com/channel/0029VbAEnI4DZ4LddxZbvK1d"
     };
 
     const igBtn = document.getElementById("ig-btn");
     const igBtnText = document.getElementById("ig-btn-text");
     const newDlBtn = document.getElementById("new-dl-btn");
-    const oldDlBtn = document.getElementById("old-dl-btn");
+    const whatsappChannelBtn = document.getElementById("whatsapp-channel-btn");
     const newDlText = document.getElementById("new-dl-text");
     const hintText = document.getElementById("hint-text");
 
-    newDlBtn.href = RELEASES.newApk;
-    oldDlBtn.href = RELEASES.oldApk;
+    newDlBtn.href = LINKS.newApk;
+    whatsappChannelBtn.href = LINKS.whatsappChannel;
 
     let unlocked = false;
 
